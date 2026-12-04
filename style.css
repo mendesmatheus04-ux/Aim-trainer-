@@ -1,3 +1,8 @@
+/* Garante que elementos escondidos pelo JavaScript sumam mesmo tendo display: flex */
+[hidden] {
+  display: none !important;
+}
+
 /* Variáveis de cores para o tema claro (padrão) */
 :root {
   --cor-fundo: #f4f6f9;
