@@ -1,38 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Capa de modelo de jogo">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1120" />
-      <stop offset="1" stop-color="#1e3a8a" />
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" />
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <rect width="1280" height="720" fill="#0f172a" />
+  <rect x="40" y="40" width="1200" height="640" rx="28" fill="#1e293b" stroke="#334155" stroke-width="4" />
 
-  <rect width="800" height="450" fill="url(#bg)" />
-  <rect width="800" height="450" fill="url(#grid)" />
-  <circle cx="690" cy="60" r="150" fill="#3b82f6" opacity="0.2" />
+  
+  <circle cx="640" cy="360" r="240" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="14 10" />
+  <circle cx="640" cy="360" r="150" fill="none" stroke="#3b82f6" stroke-width="3" opacity="0.5" />
+  <line x1="640" y1="80" x2="640" y2="640" stroke="#334155" stroke-width="2" />
+  <line x1="360" y1="360" x2="920" y2="360" stroke="#334155" stroke-width="2" />
 
-  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
-    <text x="56" y="72" fill="#93c5fd" font-size="15" font-weight="800" letter-spacing="4">JOGOS VR</text>
+  
+  <circle cx="290" cy="320" r="88" fill="#7c3aed" />
+  <text x="290" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">water</text>
 
-    <g transform="translate(520 130)">
-      <circle cx="90" cy="90" r="86" fill="none" stroke="#334155" stroke-width="14" />
-      <circle cx="90" cy="90" r="56" fill="none" stroke="#f59e0b" stroke-width="14" />
-      <circle cx="90" cy="90" r="26" fill="#3b82f6" />
-      <circle cx="90" cy="90" r="8" fill="#ffffff" />
-    </g>
+  
+  <circle cx="990" cy="410" r="88" fill="#d97706" />
+  <text x="990" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">apple</text>
 
-    <text x="56" y="280" fill="#ffffff" font-size="54" font-weight="900" letter-spacing="-1.5">Seu jogo aqui</text>
-    <text x="58" y="320" fill="#bfdbfe" font-size="19" font-weight="600">Copie esta pasta, troque o conteúdo e entregue.</text>
+  
+  <circle cx="640" cy="360" r="102" fill="#16a34a" stroke="#ffffff" stroke-width="6" />
+  <text x="640" y="372" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#ffffff" text-anchor="middle">bread</text>
 
-    <g transform="translate(58 352)">
-      <rect width="128" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="64" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">pasta-modelo</text>
-    </g>
-    <g transform="translate(198 352)">
-      <rect width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="75" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">HTML + CSS + JS</text>
-    </g>
-  </g>
+  
+  <rect x="440" y="76" width="400" height="84" rx="18" fill="#0f172a" stroke="#3b82f6" stroke-width="3" />
+  <text x="640" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="#3b82f6" text-anchor="middle">AimX</text>
+
+  <text x="640" y="615" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600" fill="#cbd5e1" text-anchor="middle">Inglês • Vocabulário e Mira</text>
 </svg>
